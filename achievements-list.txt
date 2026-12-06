@@ -1,0 +1,57 @@
+# Grand Theft Auto VI (Xbox Title ID 2035456122 / SCID 00000000-0000-0000-0000-00007952987a)
+# Format: <id>\t<points>\t<flags>\t<name>\t<about>
+1	5		Just Like Paradise	Complete Gone Fishing.
+2	20		Paradise Lost	Complete Chapter 1.
+3	20		T**s Ass Drug Money	Complete Chapter 2.
+4	20		Vice City, Baby!	Complete Chapter 3.
+5	20		Top Of The World, Ma	Complete Chapter 4.
+6	50		You Gotta Know When to Get Off	Complete the final mission.
+7	10		Trust	Complete Breakfast Run.
+8	25		Break the Bank	Complete The Cartel Heist.
+9	15		Family Matters	Complete Child's Play.
+10	15		DWNFALL	Complete Headliners.
+11	25		Hi-Jacked	Complete VCIA Takedown.
+12	25		Snow Storm	Complete Operation Savage Glory.
+13	100		A Long Road	Attain 100% Completion.
+14	40		Cunning Stunts	Complete 250 Stunts.
+15	20		Master of None	Try each type of activity once.
+16	40		The Shootist	Earn a gold medal in all Shooting Range challenges.
+17	15		Top Fun	Win a Top Fun Drone Race at every location.
+18	20		Earn Cash, Not Kudos	Win 20 different races.
+19	10		Baited My Tackle	Beat Cal in a fishing challenge.
+20	10		Stick Fiddler	Complete an arcade game.
+21	15		Road to Rehabilitation	Complete the final mission for Andy.
+22	15		This Was No Boat Accident	Complete the final mission for Kenton.
+23	15		The Lone Rider	Complete the final mission for Billy.
+24	30		Strangers & Freaks	Complete 8 mission strands for strangers across the state of Leonida.
+25	20		Supply & Demand	Complete the final mission for Randy.
+26	15		Spin On This!	Complete the final mission for Tyrone.
+27	10		Positive Mental Attitude	Meditate at every spot across Leonida.
+28	15		Fair Game	Hunt a unique animal for Bret.
+29	30		Don't Touch My Deck	Complete 3 Collectible Card sets.
+30	30		You WAiNKer!	WAiNK It at 100 locations.
+31	5		One Last Thing	Complete 50 Challenges.
+32	20		Hot Together	Lose a 4 star Wanted Level with your partner and escape the heat.
+33	20		Retail Therapy	Rob 3 shops back-to-back with your partner without losing your Wanted Level.
+34	20		Whip It Good	Discover 100 vehicles.
+35	10		Gunslinger	Take down 5 enemies in a single use of Combat Focus.
+36	10		Catch Me If You Can	Make an unscheduled departure at VCIA.
+37	10		Challenging Tank	Kinda hot in these Rhinos.
+38	10		Sneakthief	Rob a jewelry store without being detected.
+39	40		Maximum Withdrawal	Rob 5 Bank Vaults and escape.
+40	10		A Classic Blitz Play	Rob an Armored Truck and escape.
+41	20		The Goodtime State	Explore all of Leonida.
+42	20		Pest Control	Rob an Illegal Operation belonging to each gang.
+43	5		In The Beginning…	Enjoy a cocktail with a view on Ocean Beach.
+44	5		Capital Offense	Smash your way out of a vehicle showroom in classic style.
+45	5		Let’s Go Bowling	Follow-through at the Kolt & Associates' bowling alley.
+46	5		Personal Best	A partnership with mass appeal.
+47	5		Actions Speak Louder	Choices made (for better or worse).
+48	5		Bad Luck, I Guess	Second time's the charm.
+49	5		The Truth Is Out There	What the hell just happened?
+50	5		Ten Pin	Bowl 'em over with a melee drive-by.
+51	20		Dime on the Dollar	Earn $250,000 laundering Marked Bills through your contacts.
+52	15		Treat Yo Self	Spend $100,000 across all shops.
+53	15		Little Boxes	Purchase all garage properties.
+54	15		On the Spot	Register 10 vehicles to the Scooter Bros app.
+1000	0	p	Vice Got a Price!	Congratulations! You're a Leonida Legend.
